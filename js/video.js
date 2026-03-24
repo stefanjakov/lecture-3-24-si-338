@@ -1,9 +1,12 @@
-window.addEventListener("load", function() {
-    console.log("Hi")
-})
+var video = document.querySelector("#player1");
 
-// document.querySelector("#play").addEventListener("click", function() {
-// 	console.log("Play Video");
-// 	video.play();
-// 	volume_display.innerHTML = video.volume *100 + "%"
-// })
+function play() {
+  console.log("Play Video");
+  video.play();
+  volume_display.innerHTML = video.volume * 100 + "%"
+}
+
+function pause() {
+  console.log("Pause Video");
+  video.pause()
+}
